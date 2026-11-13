@@ -1,10 +1,19 @@
+<div align="center">
+
+<img src="docs/banner.svg" alt="paradox-logic banner" width="1000">
+
 # paradox-logic
+
+### Parity holonomy of Boolean constraint networks — and why "paradox logic" is a coordinate, not a new class of computation.
 
 [![Release](https://img.shields.io/github/v/release/kostyk348/paradox-logic?sort=semver&color=blue)](https://github.com/kostyk348/paradox-logic/releases)
 [![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/kostyk348/paradox-logic/blob/master/LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/kostyk348/paradox-logic?branch=master)](https://github.com/kostyk348/paradox-logic/commits/master)
 
-**Parity holonomy of Boolean constraint networks — and why "paradox logic" is a coordinate, not a new class of computation.**
+</div>
+
+---
+
 
 A test-driven study of one thesis: *can a system escape the "state + rule" form by treating paradox as a foundation rather than an error?* This repository formalizes the claim over GF(2), turns every assertion into a checkable experiment, and reports which parts survive.
 
