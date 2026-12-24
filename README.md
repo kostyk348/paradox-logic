@@ -7,7 +7,7 @@
 ### Parity holonomy of Boolean constraint networks — and why "paradox logic" is a coordinate, not a new class of computation.
 
 [![Release](https://img.shields.io/github/v/release/kostyk348/paradox-logic?sort=semver&color=blue)](https://github.com/kostyk348/paradox-logic/releases)
-[![License: MITPA-1.2](https://img.shields.io/badge/license-MITPA--1.2-red.svg)](https://github.com/kostyk348/paradox-logic/blob/master/LICENSE)
+[![License: MITPA-1.3](https://img.shields.io/badge/license-MITPA--1.3-red.svg)](https://github.com/kostyk348/paradox-logic/blob/master/LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/kostyk348/paradox-logic?branch=master)](https://github.com/kostyk348/paradox-logic/commits/master)
 
 </div>
@@ -447,4 +447,4 @@ and for images the win is *zero-shot invariance* (train upright only) with the *
 
 ## License
 
-MITPA-1.2 — see [LICENSE](LICENSE).
+MITPA-1.3 — see [LICENSE](LICENSE).
